@@ -1,0 +1,11 @@
+{
+  "name": "pollipond.ui",
+  "version": "1.0.0",
+  "displayName": "Pollipond UI",
+  "description": "UI framework for Pollipond.",
+  "unity": "6000.0",
+  "author": {
+    "name": "Mike",
+    "email": "yuchun1108@gmail.com"
+  }
+}
